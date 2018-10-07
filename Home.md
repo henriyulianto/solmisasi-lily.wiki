@@ -11,7 +11,7 @@ In my country (Indonesia), *solmisasi* takes the form of 1 to 7 for "do re mi fa
 - Flattened notes are written by putting "**\\**" (downward backslash) over the notes' number. 
 - Single dot ABOVE a specific number is used to represent an octave higher note.
 - Single dot BELOW a specific number is used to represent an octave lower note.
-- *Solmisasi* applies *movable/flexible "do"* system
+- *Solmisasi* applies *movable/flexible "do"* system.
 
 ### Equivalency of *solmisasi* to standar musical notation
 (under construction)

@@ -13,12 +13,6 @@ In my country (Indonesia), *solmisasi* takes the form of 1 to 7 for "do re mi fa
 - Single dot BELOW a specific number is used to represent an octave lower note.
 - *Solmisasi* applies *movable/flexible "do"* system.
 
-### Equivalency of *solmisasi* to standar musical notation
-(under construction)
-
-### How to use this library
-(under construction)
-
 ### Further readings
 - [Solmization](https://en.wikipedia.org/wiki/Solmization) 
 - [Solfège](https://en.wikipedia.org/wiki/Solfège)

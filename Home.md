@@ -21,4 +21,5 @@ In my country (Indonesia), *solmisasi* takes the form of 1 to 7 for "do re mi fa
 
 ### Further readings
 - [Solmization](https://en.wikipedia.org/wiki/Solmization) 
-- [Solfège](https://en.wikipedia.org/wiki/Solfège) 
+- [Solfège](https://en.wikipedia.org/wiki/Solfège)
+- [Numbered musical notation](https://en.wikipedia.org/wiki/Numbered_musical_notation)

@@ -1,5 +1,3 @@
-# solmisasi-lily
-
 This repository contains my workarounds on engraving ***solmisasi*** / ***not angka*** numbered musical notation (widely used in Indonesia), instead of standard Western musical notation, using the mighty [Lilypond](http://lilypond.org). 
 
 This software would always be in **beta phase**, as some extra works might have to be done in engraving such a specific score or sheet music in this notation system.

@@ -1,2 +1,2 @@
-# Useful Resources
+# Resources
 * [Lilypond - Music notation for everyone](http://lilypond.org/)
